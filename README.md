@@ -10,7 +10,7 @@ Persönliche Konfiguration von OpenCode und OpenChamber (macOS).
 | `opencode/AGENTS.md` | `~/.config/opencode/AGENTS.md` | Globale Agent-Hinweise (u. a. NanoKVM) |
 | `opencode/package.json` | `~/.config/opencode/package.json` | Plugin-Abhängigkeit `@opencode-ai/plugin` |
 | `opencode/snippet/cpd.md` | `~/.config/opencode/snippet/cpd.md` | Eigener Snippet |
-| `openchamber/settings.json` | `~/.config/openchamber/settings.json` | Projekte, Theme, Permission-Modus, Relay |
+| `openchamber/settings.json` | `~/.config/openchamber/settings.json` | Theme, Permission-Modus, Relay, Modell-Listen, Benachrichtigungen |
 | `openchamber/preferences.json` | `~/.config/openchamber/preferences.json` | Themes, Favoriten-Modelle, Benachrichtigungen |
 
 Skills und Plugins kommen nicht aus eigenen Dateien, sondern aus den Einträgen in `opencode.jsonc`:
@@ -23,6 +23,8 @@ Beim Start installiert OpenCode diese selbst nach `~/.cache/opencode/packages` b
 ## Nicht enthalten
 
 Chats, Logs, Sprachmodelle, Laufzeitdaten (`run/`, `relay-*`, `jwt-secret`, `*-identity.json`), `auth.json` und alle Zugangsdaten. Tokens sind durch `{env:VAR}` ersetzt.
+
+Keine absoluten Pfade: Projektliste, `lastDirectory`, `homeDirectory`, `opencodeBinary` und die Session-Permissions fehlen, weil sie maschinen- bzw. sitzungsgebunden sind. Projekte nach dem Restore in der UI wieder hinzufügen.
 
 ## Wiederherstellen
 
