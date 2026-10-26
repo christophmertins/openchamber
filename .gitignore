@@ -1,0 +1,15 @@
+node_modules/
+.DS_Store
+
+# Zugangsdaten und Laufzeitdaten
+auth.json
+server-password.txt
+service.json
+jwt-secret
+*-identity.json
+relay-host.lock
+.env
+chats/
+logs/
+speech-models/
+run/

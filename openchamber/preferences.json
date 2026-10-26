@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "fields": {
+    "lightThemeId": {
+      "updatedAt": 1790535004893,
+      "value": "openchamber-light"
+    },
+    "darkThemeId": {
+      "updatedAt": 1790535004893,
+      "value": "openchamber-dark"
+    },
+    "notifyOnSubtasks": {
+      "updatedAt": 1790535004893,
+      "value": true
+    },
+    "notifyOnCompletion": {
+      "updatedAt": 1790535004893,
+      "value": true
+    },
+    "notifyOnError": {
+      "updatedAt": 1790535004893,
+      "value": true
+    },
+    "notifyOnQuestion": {
+      "updatedAt": 1790535004893,
+      "value": true
+    },
+    "notificationTemplates": {
+      "updatedAt": 1790535004893,
+      "value": {
+        "completion": {
+          "title": "{agent_name} is ready",
+          "message": "{model_name} completed the task"
+        },
+        "error": {
+          "title": "Tool error",
+          "message": "{last_message}"
+        },
+        "question": {
+          "title": "Input needed",
+          "message": "{last_message}"
+        },
+        "subtask": {
+          "title": "{agent_name} is ready",
+          "message": "{model_name} completed the task"
+        }
+      }
+    },
+    "favoriteModels": {
+      "updatedAt": 1792862528986,
+      "value": [
+        {
+          "providerID": "nemotron-bolt",
+          "modelID": "nemotron-3.5-bolt"
+        },
+        {
+          "providerID": "openrouter",
+          "modelID": "deepseek/deepseek-v4.1-flash-1017"
+        },
+        {
+          "providerID": "ollama",
+          "modelID": "nemotron-3.5-lightning:30b-mlx"
+        },
+        {
+          "providerID": "opencode",
+          "modelID": "deepseek-v4.1-flash-free"
+        },
+        {
+          "providerID": "openrouter",
+          "modelID": "deepseek/deepseek-v4.1-flash"
+        }
+      ]
+    },
+    "recentModels": {
+      "updatedAt": 1792920135210,
+      "value": [
+        {
+          "providerID": "openrouter",
+          "modelID": "deepseek/deepseek-v4.1-flash-1017"
+        },
+        {
+          "providerID": "ollama-mini",
+          "modelID": "flint"
+        },
+        {
+          "providerID": "openrouter",
+          "modelID": "~z-ai/glm-flash-latest"
+        },
+        {
+          "providerID": "openrouter",
+          "modelID": "moonshotai/kimi-k3.1-pro"
+        },
+        {
+          "providerID": "opencode",
+          "modelID": "deepseek-v4.1-flash-free"
+        }
+      ]
+    },
+    "hiddenModels": {
+      "updatedAt": 1790535324900,
+      "value": []
+    },
+    "collapsedModelProviders": {
+      "updatedAt": 1790535324900,
+      "value": []
+    },
+    "recentAgents": {
+      "updatedAt": 1792615863866,
+      "value": [
+        "build"
+      ]
+    },
+    "recentEfforts": {
+      "updatedAt": 1792862528986,
+      "value": {
+        "openrouter/deepseek/deepseek-v4.1-flash": [
+          "default"
+        ],
+        "openrouter/z-ai/glm-5.3-flashx": [
+          "default"
+        ],
+        "openrouter/deepseek/deepseek-v4-pro-0813": [
+          "default"
+        ],
+        "opencode/deepseek-v4.1-flash-free": [
+          "default"
+        ],
+        "opencode/minimax-m3.1-flash-free": [
+          "default"
+        ],
+        "opencode/glm-5.3-flash-free": [
+          "default"
+        ],
+        "openrouter/deepseek/deepseek-v4.1-flash-1017": [
+          "default"
+        ],
+        "nemotron-bolt/nemotron-3.5-bolt": [
+          "default",
+          "think"
+        ],
+        "openrouter/~z-ai/glm-flash-latest": [
+          "default"
+        ]
+      }
+    },
+    "workStatusPanelEnabled": {
+      "updatedAt": 1790576734632,
+      "value": true
+    },
+    "defaultModel": {
+      "updatedAt": 1792503001348,
+      "value": "openrouter/deepseek/deepseek-v4.1-flash-1017"
+    },
+    "customProviderIcons": {
+      "updatedAt": 1791405143221,
+      "value": {}
+    },
+    "favoriteAgents": {
+      "updatedAt": 1791834219847,
+      "value": []
+    },
+    "reportUsage": {
+      "updatedAt": 1791837555259,
+      "value": false
+    },
+    "lastSelectedModel": {
+      "updatedAt": 1792870562507,
+      "value": "openrouter/moonshotai/kimi-k3.1-pro"
+    },
+    "diffHideWhitespace": {
+      "updatedAt": 1792654292640,
+      "value": false
+    },
+    "defaultAgent": {
+      "updatedAt": 1792871982570,
+      "value": "build"
+    }
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "securityScopedBookmarks": [],
+  "lastDirectory": "/Users/cmertins/.config/openchamber/chats/2026-10-26/session-9d4fd11a-b948-4333-8184-50a3eb7d3575",
+  "homeDirectory": "/Users/cmertins",
+  "projects": [
+    {
+      "id": "path_L1VzZXJzL2NtZXJ0aW5z",
+      "path": "/Users/cmertins",
+      "addedAt": 1790535196284,
+      "lastOpenedAt": 1790535196284,
+      "sidebarCollapsed": true
+    },
+    {
+      "id": "path_L1VzZXJzL2NtZXJ0aW5zL3Byb2plY3RzL3RlYW1tYW5hZ2Vy",
+      "path": "/Users/cmertins/projects/teammanager",
+      "label": "teammanager",
+      "color": "success",
+      "addedAt": 1790535309186,
+      "lastOpenedAt": 1790535309188,
+      "sidebarCollapsed": true
+    },
+    {
+      "id": "path_L1VzZXJzL2NtZXJ0aW5zL0RvY3VtZW50cy9HaXRIdWIvaG9tZWFzc2lzdGFudA",
+      "path": "/Users/cmertins/Documents/GitHub/homeassistant",
+      "label": "homeassistant",
+      "color": "#12a594",
+      "addedAt": 1792001121300,
+      "lastOpenedAt": 1792001121302,
+      "sidebarCollapsed": true
+    },
+    {
+      "id": "path_L1VzZXJzL2NtZXJ0aW5zL0RvY3VtZW50cy9HaXRIdWIvc2VydmVybWFuYWdlcg",
+      "path": "/Users/cmertins/Documents/GitHub/servermanager",
+      "label": "servermanager",
+      "color": "#30a46c",
+      "addedAt": 1792252686751,
+      "lastOpenedAt": 1792252686751,
+      "sidebarCollapsed": false
+    },
+    {
+      "id": "path_L1VzZXJzL2NtZXJ0aW5zL0RvY3VtZW50cy9HaXRIdWIvaGEtc3BpZWxlcnBsdXM",
+      "path": "/Users/cmertins/Documents/GitHub/ha-spielerplus",
+      "label": "ha-spielerplus",
+      "color": "#8e4ec6",
+      "addedAt": 1792260276458,
+      "lastOpenedAt": 1792260276459,
+      "sidebarCollapsed": false
+    },
+    {
+      "id": "path_L1VzZXJzL2NtZXJ0aW5zL3Byb2plY3RzL01lY2tsZW5idXJnLUJ1bGxzLmRl",
+      "path": "/Users/cmertins/projects/Mecklenburg-Bulls.de",
+      "label": "Mecklenburg-Bulls.de",
+      "color": "#d6a312",
+      "addedAt": 1792617792989,
+      "lastOpenedAt": 1792617792991,
+      "sidebarCollapsed": false
+    },
+    {
+      "id": "path_L1VzZXJzL2NtZXJ0aW5zL3Byb2plY3RzL3dlYi1zY2FubmVy",
+      "path": "/Users/cmertins/projects/web-scanner",
+      "label": "web-scanner",
+      "color": "#d6409f",
+      "addedAt": 1792747848163,
+      "lastOpenedAt": 1792747848164
+    }
+  ],
+  "activeProjectId": "path_L1VzZXJzL2NtZXJ0aW5z",
+  "opencodeBinary": "/Users/cmertins/.opencode/bin/opencode",
+  "privateRelay": {
+    "enabled": true,
+    "relayUrl": "wss://relay.openchamber.dev/ws"
+  },
+  "permissionDefaultMode": "safety",
+  "permissionAutoAccept": {
+    "sessions": {
+      "ses_ece20f3e8ffe3kA4T5HahRadHW": "safety",
+      "ses_ece192673ffekRlvbmzSrJ27GX": "safety",
+      "ses_eca2fe90cffeK1iUJKDB6h525T": "safety",
+      "ses_ec7622abbffeu1VUOF5tZ6PJwu": "safety",
+      "ses_ec75ecec5ffeCz8ovY0C4AN7Ko": "safety",
+      "ses_ec45fbaa0ffedegxDS9MF2AH48": "safety",
+      "ses_ec45db98fffeByGtf78MyMAEQc": "safety",
+      "ses_ec4207a32ffeyIisqObBg5bGCl": "safety",
+      "ses_ec4199202ffejPGocnp73zFGX4": "safety",
+      "ses_ec418ad89ffevdpLhcEN07PTZt": "safety",
+      "ses_ec4129934ffe2Fw2ZvmllonbAp": "safety",
+      "ses_ec3bfcdafffeuYSo1AqT2Mziya": "safety",
+      "ses_ec3af9befffelehsHcEdUQbrV8": "safety",
+      "ses_ec2295467ffeGOpoWo9fC8gn2U": "safety",
+      "ses_ec1de3725ffeTCTMy31J32clIL": "safety",
+      "ses_ec168633fffe3cwlKNH75kBEdW": "safety",
+      "ses_ec03c1ac4ffeOoKPQZvuNSluEW": "safety",
+      "ses_ebcfe1ef8ffeTFiQgJwcflX2ij": "safety",
+      "ses_ebcf203ebffeTaypRq2s026aa6": "safety",
+      "ses_ebcd1cc8fffeCc3OsXIM3Ujgj8": "safety",
+      "ses_ebcbdd5e0ffePKnfQN8bZhoiqx": "safety",
+      "ses_ebc6c49c0ffeCWmbX652REclPv": "safety",
+      "ses_ebc11bf3cffeUrv46uAV3guRJZ": "safety",
+      "ses_eba18a0f7ffe6cwR7554CNfVp8": "safety",
+      "ses_eba17f5b1ffezZBDA0eVyqpLY7": "safety",
+      "ses_eb5758cc8ffeD50XtSaEVECWf3": "safety",
+      "ses_eb5740806ffeWa0KDoVglgTgLv": "safety",
+      "ses_eb56eb41affeIZ58cIBPNvHvFq": "safety",
+      "ses_eb56b08c7ffezJu4M7QCAfNek2": "safety",
+      "ses_eb569932bffeBEWQTDcVNZyGpj": "safety",
+      "ses_eb4e48501ffe9d0P36qn0E6xcy": "safety",
+      "ses_eb4bfeaaaffeoyvPe62ugmXZhK": "safety",
+      "ses_eb4b8ca7dffeHBy2AfvsDmvqa6": "safety",
+      "ses_eb4b7e7e0ffeqSk4mRmxkv2OpJ": "safety",
+      "ses_eb21942a6ffetvfN1Z2qWdMX5X": "safety",
+      "ses_eb1f26ed2ffet6pQIGVoX2a5Cb": "safety",
+      "ses_eb1c5cc3dffe4zdudkLBJG4npI": "safety",
+      "ses_eb0480b51ffe1VDd465yAVHKVA": "safety",
+      "ses_eafcc9cdaffeE3Snj7O4siA5sv": "safety",
+      "ses_eafc3d564ffeJNP3dA9bQyRW37": "safety",
+      "ses_eafc17be2ffeYCe3HFkDCb0fPi": "safety",
+      "ses_eaf72d94fffe2LqRx13tKHNeQ0": "safety",
+      "ses_eaf7298cbffeK6lPN43AcpKg6q": "safety",
+      "ses_eaf71d19fffe013ke7JWRlWxNp": "safety",
+      "ses_ead09de53ffew5S9vFKMJa29pc": "safety",
+      "ses_eab20ee7cffej867EWC8B2F9BO": "safety",
+      "ses_eab208937ffetHS5aICzvquLYQ": "safety",
+      "ses_eab1c5d82ffeDnIYk10Yd4SHml": "safety",
+      "ses_ea7f2f0bdffeddayz13JKa0CBK": "safety",
+      "ses_ea670db98ffei65NBmnxkQ71WH": "safety",
+      "ses_ea5d09ea4ffeW2u59CRLwTLJMv": "safety",
+      "ses_ea5cc630dfferfnQDf1bK9uDD1": "safety",
+      "ses_ea57fd1ceffeKIpr1tzrRKTRyd": "safety",
+      "ses_ea57e69c4ffed7bNJUiX6XSnZz": "safety",
+      "ses_ea556a346ffeKE7gKFKgSV8v4k": "safety",
+      "ses_ea235184cffeL2o1GHWuH7rDgs": "safety",
+      "ses_ea10ad2f5ffebmyYpwJ84sEAkD": "safety",
+      "ses_ea0ea0c9affeJrQrvT51bmXt8D": "safety",
+      "ses_ea00f4d19ffe3o4o625APn3eJF": "safety",
+      "ses_e9fa724ebffeiN5rL8jUK3pnRt": "safety",
+      "ses_e9f985ffeffeo5zp8QdWA5zZ1i": "safety",
+      "ses_e9f91a4e7ffem1xPQ9OtIqAka3": "safety",
+      "ses_e9f8fad52ffe7rbIPuUNPuGsp9": "safety",
+      "ses_e9f81f6f1ffe4sqSDFmxFyYLX9": "safety",
+      "ses_e9d9df2fcffedmugpCHW4P1XIv": "safety",
+      "ses_e9d9d6164ffe52hfQtCNqNY7w4": "safety",
+      "ses_e9d522a4fffesvv2DakmTytb0Q": "safety",
+      "ses_e9d505d6effet96fLYSyi8J2Gj": "safety",
+      "ses_e9d50048fffesfkticPZJ65feT": "safety",
+      "ses_e9d4ea0fcffe3EWDYeRJMxIyEa": "safety",
+      "ses_e9d47ea59ffeuo3RvhuAJW8wlq": "safety",
+      "ses_e9d451c89ffe1kzD4iDAGxRS4d": "safety",
+      "ses_e9d2f4e0dffevqTExx6PdwICs3": "safety",
+      "ses_e9d2b0fa5ffeZpADhMX3q9IJJO": "safety",
+      "ses_e9d2045daffeA1UCmU200GQA3u": "safety",
+      "ses_e9ccfeeafffetZbgM3DHx5UGIy": "safety",
+      "ses_e9ccfb0a9ffedNahWJ9JZUjX7v": "safety",
+      "ses_e9cbe3a26ffe9ppw8O6WXpTfi2": "safety",
+      "ses_e9cbc66c2ffe41mAK7XdT3M5Bi": "safety",
+      "ses_e9c81a581ffeCmGxIrkna3nKD3": "safety",
+      "ses_e9c80d107ffe5TuUEoo5ByeaSH": "safety",
+      "ses_e9c7e0faaffeenNcDLTHR1Ou3x": "safety",
+      "ses_e9c7dbba5ffe5kVgH0XqgaCEa7": "safety",
+      "ses_e9c70176bffeR14EXm7m4I9o4j": "safety",
+      "ses_e9bf832a3ffeq165vhFSu26OU9": "safety",
+      "ses_e9bdfc81bffenWGDn4hF5Zv8s0": "safety",
+      "ses_e9b284f8bffeF3gJ1c4KCIvdnN": "safety",
+      "ses_e9b0060bdffeZDyzclkUthZY4B": "safety",
+      "ses_e9ace1e7bffeW6I4MVNxjo0zna": "safety",
+      "ses_e9ac6f4efffejfSSaDpwkVCuD1": "safety",
+      "ses_e9aa39eaaffeImnmVTj4D2RUsA": "safety",
+      "ses_e9a9960d0ffeDGIbrClSu1RN9o": "safety",
+      "ses_e9870c58dffeShgKkSX8YatNdL": "safety",
+      "ses_e9855cfabffeEymM9bjr8mE6Gq": "safety",
+      "ses_e980cc9e6ffexRmEAFaXOLwdBK": "safety",
+      "ses_e9806b624ffevgETRxJJFX2m9q": "safety",
+      "ses_e97eb1827ffevltlhSuEZ12Er3": "safety",
+      "ses_e97e616a2ffem5Ogq2FSzaZT97": "safety",
+      "ses_e97e14e06ffeu0w6RX28S6yMDz": "safety",
+      "ses_e97ce3041ffemDrMz4lNOq132a": "safety",
+      "ses_e97b60b75ffevdtGqZUnrL5iIa": "safety",
+      "ses_e97a32dbaffe3PgdnLeTpjoXft": "safety",
+      "ses_e972b7af6ffeCfWziCQKb4ALbG": "safety",
+      "ses_e97277580ffe6JAYADACRPuaa7": "safety",
+      "ses_e972041a2ffePsNExrNirwYPrK": "safety",
+      "ses_e96843e73ffeR7RglCDDP8M2zD": "safety",
+      "ses_e92e64df0ffelSs2tB0FaYLqDl": "safety",
+      "ses_e92e3b9b9ffexjfb2qoZqGwnpn": "safety",
+      "ses_e92dbdbceffeW2oEOOO6xuTwZ4": "safety",
+      "ses_e9204b2f7ffeS50IqBguifXf5c": "safety",
+      "ses_e91af03e3ffes6eaxy5sferRY0": "safety",
+      "ses_e913df9ffffe5Y9NXSabz0C736": "safety",
+      "ses_e91064388ffer1suOoXWXcsN1P": "safety",
+      "ses_e90f47e96ffeHhTPthjiXPLzpk": "safety",
+      "ses_e90f2dabeffegO1sM7s5JKgZpx": "safety",
+      "ses_e90c78a58ffeZe4CjcNM9DlSh3": "safety",
+      "ses_e90c3e74affeXu10ECzpT5cyNY": "safety",
+      "ses_e9096144dffetdyLTScJJsAUQC": "safety",
+      "ses_e8de24da3ffe4UeHNzVy7NQ8bW": "safety",
+      "ses_e8de164f5ffexVPAlR4itJsVZb": "safety",
+      "ses_e8daa998effesvHu2ldTZYiyfR": "safety",
+      "ses_e8da2c376ffe3aiq2MVKOMTRPR": "safety",
+      "ses_e8baa020bffeiPRU6ltU5YrKW7": "safety",
+      "ses_e8b9d37cfffeF21SI1tXUOxZHK": "safety",
+      "ses_e8b9a71beffeVRAI2trRNTumKZ": "safety",
+      "ses_e8b405e21ffe4JgIMOam2boW9b": "safety",
+      "ses_e8b366ca5ffe5b37YN9DlXEuST": "safety",
+      "ses_e8b34a21bffeg5T83EBVtLGbEw": "safety",
+      "ses_e8af0b663ffeCrwUAiqvF7jlBt": "safety",
+      "ses_e88ef70b0ffeAG60ltsC3A2AKq": "safety"
+    },
+    "revision": 130
+  },
+  "autoDeleteEnabled": true,
+  "lightThemeId": "openchamber-light",
+  "darkThemeId": "openchamber-dark",
+  "notifyOnSubtasks": true,
+  "notifyOnCompletion": true,
+  "notifyOnError": true,
+  "notifyOnQuestion": true,
+  "notificationTemplates": {
+    "completion": {
+      "title": "{agent_name} is ready",
+      "message": "{model_name} completed the task"
+    },
+    "error": {
+      "title": "Tool error",
+      "message": "{last_message}"
+    },
+    "question": {
+      "title": "Input needed",
+      "message": "{last_message}"
+    },
+    "subtask": {
+      "title": "{agent_name} is ready",
+      "message": "{model_name} completed the task"
+    }
+  },
+  "favoriteModels": [
+    {
+      "providerID": "nemotron-bolt",
+      "modelID": "nemotron-3.5-bolt"
+    },
+    {
+      "providerID": "openrouter",
+      "modelID": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "providerID": "ollama",
+      "modelID": "nemotron-3.5-lightning:30b-mlx"
+    },
+    {
+      "providerID": "opencode",
+      "modelID": "deepseek-v4.1-flash-free"
+    },
+    {
+      "providerID": "openrouter",
+      "modelID": "deepseek/deepseek-v4.1-flash"
+    }
+  ],
+  "recentModels": [
+    {
+      "providerID": "openrouter",
+      "modelID": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    {
+      "providerID": "ollama-mini",
+      "modelID": "flint"
+    },
+    {
+      "providerID": "openrouter",
+      "modelID": "~z-ai/glm-flash-latest"
+    },
+    {
+      "providerID": "openrouter",
+      "modelID": "moonshotai/kimi-k3.1-pro"
+    },
+    {
+      "providerID": "opencode",
+      "modelID": "deepseek-v4.1-flash-free"
+    }
+  ],
+  "hiddenModels": [],
+  "collapsedModelProviders": [],
+  "recentAgents": [
+    "build"
+  ],
+  "recentEfforts": {
+    "openrouter/deepseek/deepseek-v4.1-flash": [
+      "default"
+    ],
+    "openrouter/z-ai/glm-5.3-flashx": [
+      "default"
+    ],
+    "openrouter/deepseek/deepseek-v4-pro-0813": [
+      "default"
+    ],
+    "opencode/deepseek-v4.1-flash-free": [
+      "default"
+    ],
+    "opencode/minimax-m3.1-flash-free": [
+      "default"
+    ],
+    "opencode/glm-5.3-flash-free": [
+      "default"
+    ],
+    "openrouter/deepseek/deepseek-v4.1-flash-1017": [
+      "default"
+    ],
+    "nemotron-bolt/nemotron-3.5-bolt": [
+      "default",
+      "think"
+    ],
+    "openrouter/~z-ai/glm-flash-latest": [
+      "default"
+    ]
+  },
+  "workStatusPanelEnabled": true,
+  "defaultModel": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+  "customProviderIcons": {},
+  "favoriteAgents": [],
+  "reportUsage": false,
+  "lastSelectedModel": "openrouter/moonshotai/kimi-k3.1-pro",
+  "diffHideWhitespace": false,
+  "defaultAgent": "build"
+}
