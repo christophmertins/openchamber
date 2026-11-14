@@ -21,6 +21,7 @@ Dieses Verzeichnis ist die Quelle des Images; deployt wird nach `/opt/openchambe
 | Container | `openchamber` (`openchamber:local`, `restart: unless-stopped`) |
 | Port | 3000 → `192.168.1.121:3000` |
 | UI-Passwort | `/opt/openchamber/.env` (`OPENCHAMBER_UI_PASSWORD`) |
+| GitHub | `gh` im Image; Token als `GH_TOKEN` in `/opt/openchamber/.env` (Quelle: `data/openchamber/github-auth.json`) |
 | Versionen | OpenChamber 2.7.1, OpenCode 2.3.0, Node 24 |
 | Daten | `/opt/openchamber/data/*` (Config + OpenCode-State), `/opt/openchamber/workspaces` |
 | Projektpfade | `/opt/openchamber/users` → `/Users` im Container: die Mac-Pfade (`/Users/cmertins/...`) bleiben unverändert, damit Sessions und Projekt-Einträge gültig bleiben |

@@ -9,6 +9,12 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 # image's "node" user is UID/GID 1000, which matches the bind mounts on the host
 RUN mkdir -p /home/openchamber && chown node:node /home/openchamber
 
+# GitHub CLI, gepinnt; das Token kommt zur Laufzeit als GH_TOKEN aus /opt/openchamber/.env
+RUN curl -fsSL https://github.com/cli/cli/releases/download/v2.104.0/gh_2.104.0_linux_amd64.tar.gz \
+      | tar xz -C /tmp \
+  && install -m 755 /tmp/gh_2.104.0_linux_amd64/bin/gh /usr/local/bin/gh \
+  && rm -rf /tmp/gh_2.104.0_linux_amd64
+
 USER node
 ENV HOME=/home/openchamber
 ENV NPM_CONFIG_PREFIX=/home/openchamber/.npm-global
