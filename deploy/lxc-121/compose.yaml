@@ -1,0 +1,20 @@
+services:
+  openchamber:
+    build: .
+    image: openchamber:local
+    container_name: openchamber
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    env_file: .env
+    volumes:
+      - ./data/openchamber:/home/openchamber/.config/openchamber
+      - ./data/opencode/share:/home/openchamber/.local/share/opencode
+      - ./data/opencode/state:/home/openchamber/.local/state/opencode
+      - ./data/opencode/config:/home/openchamber/.config/opencode
+      - ./data/ssh:/home/openchamber/.ssh
+      - ./workspaces:/home/openchamber/workspaces
+      # Projektpfade der Mac-Instanz bleiben unverändert (/Users/cmertins/...)
+      - ./users:/Users

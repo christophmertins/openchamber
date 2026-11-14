@@ -12,6 +12,7 @@ Persönliche Konfiguration von OpenCode und OpenChamber (macOS).
 | `opencode/snippet/cpd.md` | `~/.config/opencode/snippet/cpd.md` | Eigener Snippet |
 | `openchamber/settings.json` | `~/.config/openchamber/settings.json` | Theme, Permission-Modus, Relay, Modell-Listen, Benachrichtigungen |
 | `openchamber/preferences.json` | `~/.config/openchamber/preferences.json` | Themes, Favoriten-Modelle, Benachrichtigungen |
+| `deploy/lxc-121/` | `/opt/openchamber` auf CT 121 | Docker-Deployment (Dockerfile, compose, Betriebsnotizen) |
 
 Skills und Plugins kommen nicht aus eigenen Dateien, sondern aus den Einträgen in `opencode.jsonc`:
 
