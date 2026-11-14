@@ -75,10 +75,19 @@ den jeweiligen Server:
 | `proxmox` | `mcp-proxmox.sh` | API-Token `root@pam!openchamber` |
 | `paperless` | `mcp-paperless.sh` | `PAPERLESS_TOKEN` (DRF-Token) |
 | `immich` | `mcp-immich.sh` | API-Key (nur Lesen) |
-| `unifi` | `mcp-unifi.sh` | `UNIFI_NETWORK_API_KEY` fehlt noch → `enabled: false` |
+| `unifi` | `mcp-unifi.sh` | API-Key aus der UniFi-OS-Konsole (`UNIFI_NETWORK_HOST` **ohne** `https://`) |
 | `homeassistant` | — | `ha-mcp` mit `HOMEASSISTANT_TOKEN` |
 | `context7` | — | remote `https://mcp.context7.com/mcp`, kein Key nötig |
 | `code-review-graph` | — | `.venv/bin/code-review-graph serve` (Graph je Repo, `code-review-graph build`) |
+
+### UniFi-Zugang
+
+`UNIFI_NETWORK_HOST=10.0.0.1` (nur Host, kein Schema – mit `https://` scheitert der
+Capability-Probe des Servers). Ein API-Key aus der UniFi-OS-Konsole reicht nur für
+Inventar-Lesevorgänge (Geräte, Clients, Netzwerke). Alles mit Live-Statistik
+(`unifi_get_network_health`, `…_stats`, DPI) verlangt zusätzlich
+`UNIFI_NETWORK_USERNAME`/`UNIFI_NETWORK_PASSWORD`, sonst antwortet der Server mit
+„requires Network session authentication".
 
 ## Betrieb
 
