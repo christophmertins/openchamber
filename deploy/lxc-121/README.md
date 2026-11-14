@@ -58,6 +58,9 @@ verlangen. `proxmox-mcp` und `hass-mcp` hängen an `mcp<2`, die übrigen an
 
 `graphify install --platform opencode` schreibt Skill und Hook nach
 `~/.config/opencode/skills|plugins` (gemountet, überlebt Recreate).
+`code-review-graph install` kennt in 2.3.9 kein `--platform` und schreibt nur
+eine Claude-Datei (`.mcp.json`), deshalb ist der Server in `opencode.jsonc`
+direkt mit `code-review-graph serve` eingetragen.
 
 ## MCP-Server
 
@@ -73,6 +76,8 @@ den jeweiligen Server:
 | `immich` | `mcp-immich.sh` | API-Key (nur Lesen) |
 | `unifi` | `mcp-unifi.sh` | `UNIFI_NETWORK_API_KEY` fehlt noch → `enabled: false` |
 | `homeassistant` | — | `ha-mcp` mit `HOMEASSISTANT_TOKEN` |
+| `context7` | — | remote `https://mcp.context7.com/mcp`, kein Key nötig |
+| `code-review-graph` | — | `.venv/bin/code-review-graph serve` (Graph je Repo, `code-review-graph build`) |
 
 ## Betrieb
 
